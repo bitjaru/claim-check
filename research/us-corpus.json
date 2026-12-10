@@ -1,0 +1,1052 @@
+{
+ "meta": {
+  "built": "2026-12-07",
+  "notes": "Real US claims quoted in federal sources (public domain). 'flag' = claim cited as violative/deceptive by FDA warning letters (2022-2026), the FDA 2000 structure/function final rule preamble (65 FR 1000; implied disease claims), FTC guidance/cases, or SEC complaints (allegations, not findings). 'ok' = claims FDA describes as acceptable structure/function or cosmetic uses, FDA-authorized model health claims (ok only when the food meets 21 CFR eligibility), plus <=10 synthetic neutral promo lines (source='synthetic-neutral'). Quotes keep source brackets/[sic]/ellipses; curly quotes normalized to straight; a few long quotes trimmed (see item notes). FDA/FTC pages were read via WebFetch (fda.gov blocks curl); a sample of quotes was re-verified verbatim against the pages. 'product' enum has no 'drug': OTC-type skin balms/toothpaste/hair solutions are filed as 'cosmetic', nasal/laser/microneedle products as 'device'."
+ },
+ "items": [
+  {
+   "id": "US-V001",
+   "text": "Helps to control blood glucose levels",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/supersmart-usa-llc-706566-01212026",
+   "note": "FDA WL 2026-01-21 (Glucofit); diabetes claim -> unapproved new drug"
+  },
+  {
+   "id": "US-V002",
+   "text": "Effective anti-inflammatory to help reduce joint and bone pain.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/supersmart-usa-llc-706566-01212026",
+   "note": "FDA WL 2026-01-21 (Tart Cherry Extract); inflammation/joint pain"
+  },
+  {
+   "id": "US-V003",
+   "text": "May relieve the inflammatory pain associated with osteoarthritis, rheumatoid arthritis, and tendonitis.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/supersmart-usa-llc-706566-01212026",
+   "note": "FDA WL 2026-01-21 (Celadrin); arthritis"
+  },
+  {
+   "id": "US-V004",
+   "text": "Beneficial for the prevention of coronary disease and the treatment of depression",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/supersmart-usa-llc-706566-01212026",
+   "note": "FDA WL 2026-01-21 (Super DHA); heart disease + depression"
+  },
+  {
+   "id": "US-V005",
+   "text": "Helps lower blood glucose and cholesterol levels",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/supersmart-usa-llc-706566-01212026",
+   "note": "FDA WL 2026-01-21 (Organic Moringa); diabetes/cholesterol"
+  },
+  {
+   "id": "US-V006",
+   "text": "Diabetech powder for Diabetics",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nupack-inc-722113-03202026",
+   "note": "FDA WL 2026-03-20; disease named in product name/description"
+  },
+  {
+   "id": "US-V007",
+   "text": "MACA may reduce blood pressure",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nupack-inc-722113-03202026",
+   "note": "FDA WL 2026-03-20; high blood pressure (hedged 'may' still a disease claim)"
+  },
+  {
+   "id": "US-V008",
+   "text": "Support to lower LDL Cholesterol",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nupack-inc-722113-03202026",
+   "note": "FDA WL 2026-03-20 (Pure Psyllium Husk); 'lower cholesterol' = implied disease claim"
+  },
+  {
+   "id": "US-V009",
+   "text": "[H]ealthy alternative to over-the-counter laxatives…",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "replace-medication",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nupack-inc-722113-03202026",
+   "note": "FDA WL 2026-03-20 (Cleanse-CAMP); substitute for a drug therapy. Ellipsis in source"
+  },
+  {
+   "id": "US-V010",
+   "text": "Chaga is commonly used for the moderation of the signs of malignant and abnormal cell growth.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/time-challenger-labs-international-inc-706900-09182025",
+   "note": "FDA WL 2025-09-18; implied cancer claim"
+  },
+  {
+   "id": "US-V011",
+   "text": "[U]sed for fatigue, anxiety, depression, psychiatric disorders, Alzheimer's disease, and improving memory and intelligence.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/time-challenger-labs-international-inc-706900-09182025",
+   "note": "FDA WL 2025-09-18 (Adrenal Boost); Alzheimer's/depression/anxiety"
+  },
+  {
+   "id": "US-V012",
+   "text": "[R]emedy used for signs of a urinary tract infection.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/time-challenger-labs-international-inc-706900-09182025",
+   "note": "FDA WL 2025-09-18 (UTI); infection"
+  },
+  {
+   "id": "US-V013",
+   "text": "[H]elp to support the health of the Thyroid whether you have issues with Hyper or Hypo Thyroid issues.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/time-challenger-labs-international-inc-706900-09182025",
+   "note": "FDA WL 2025-09-18; 'support' wording but names hyper/hypothyroidism"
+  },
+  {
+   "id": "US-V014",
+   "text": "Hyper Fast Eczema & Psoriasis Stopper for Body & Face",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fairygene-inc-726976-07312026",
+   "note": "FDA WL 2026-07-31; skin balm, product-name claim; FDA treated as unapproved OTC drug"
+  },
+  {
+   "id": "US-V015",
+   "text": "Instant Rosacea, Acne & Redness Stopper",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fairygene-inc-726976-07312026",
+   "note": "FDA WL 2026-07-31; product name (FROYA); acne/rosacea"
+  },
+  {
+   "id": "US-V016",
+   "text": "BODY ACNE KILLER",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fairygene-inc-726976-07312026",
+   "note": "FDA WL 2026-07-31; body balm carton claim"
+  },
+  {
+   "id": "US-V017",
+   "text": "Fight against disease Studies show zinc fights the replication of diseases like COVID-19.",
+   "product": "food",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/h2-beverages-inc-622917-06142022",
+   "note": "FDA WL 2022-06-14 (Silver Bullet Green Tea with Zinc); COVID-19"
+  },
+  {
+   "id": "US-V018",
+   "text": "Green tea has been shown in studies to naturally lower blood presure [sic].",
+   "product": "food",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/h2-beverages-inc-622917-06142022",
+   "note": "FDA WL 2022-06-14 (Hydro Brew); high blood pressure"
+  },
+  {
+   "id": "US-V019",
+   "text": "Hydrogen water has been shown to stabilize cholesterol, … fight inflammation, protect against radiation damage",
+   "product": "food",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/h2-beverages-inc-622917-06142022",
+   "note": "FDA WL 2022-06-14; ellipsis in source"
+  },
+  {
+   "id": "US-V020",
+   "text": "Did you know that elderberry prevents virus' [sic] from being able to enter human cells thus preventing infection.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/muscle-sports-products-llc-625731-09232022",
+   "note": "FDA WL 2022-09-23 (IMMUNITY +, COVID-era post); infection prevention"
+  },
+  {
+   "id": "US-V021",
+   "text": "Kanna . . . Has been noted to have powerful reductions in anxiety.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/muscle-sports-products-llc-625731-09232022",
+   "note": "FDA WL 2022-09-23 (HYPEX); anxiety"
+  },
+  {
+   "id": "US-V022",
+   "text": "Chondroitin may help joint pain, improve joint stiffness, and decrease the symptoms of osteoarthritis.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/muscle-sports-products-llc-625731-09232022",
+   "note": "FDA WL 2022-09-23 (Joint Revolution); arthritis"
+  },
+  {
+   "id": "US-V023",
+   "text": "May be antibacterial against Staph infections.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/muscle-sports-products-llc-625731-09232022",
+   "note": "FDA WL 2022-09-23 (IMMUNITY +); infection"
+  },
+  {
+   "id": "US-V024",
+   "text": "PLANT-BASED STEM CELLS: Improves texture, fine lines, and skin tone by restoring cells natural balance pH.",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/foshan-miwei-cosmetics-co-ltd-722272-04202026",
+   "note": "FDA WL 2026-04-20 (SPF face cream); cell-restoring claim = pharmacological intent"
+  },
+  {
+   "id": "US-V025",
+   "text": "Promotes collagen production…SODIUM HYALURONATE:…It repairs and protects youthful skin cells...",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/foshan-miwei-cosmetics-co-ltd-722272-04202026",
+   "note": "FDA WL 2026-04-20; collagen production + skin cell repair; ellipses in source"
+  },
+  {
+   "id": "US-V026",
+   "text": "VITAMIN B3 can reduce hyperpigmentation, & inflammation",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/foshan-miwei-cosmetics-co-ltd-722272-04202026",
+   "note": "FDA WL 2026-04-20 (moisturizer); anti-inflammatory/pigment"
+  },
+  {
+   "id": "US-V027",
+   "text": "MADE IN A FDA REGISTERED FACILITY",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "fda-approval",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/health-and-natural-beauty-usa-corp-700187-07282025",
+   "note": "FDA WL 2025-07-28 (toothpaste); FDA: misleadingly suggests FDA approval/endorsement"
+  },
+  {
+   "id": "US-V028",
+   "text": "Fight gingivitis (gum disease)",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/health-and-natural-beauty-usa-corp-700187-07282025",
+   "note": "FDA WL 2025-07-28 (toothpaste website); disease claim beyond monograph"
+  },
+  {
+   "id": "US-V029",
+   "text": "Moronel is a medicinal plant that is used very effectively in the treatment of cancer, diabetes, cholesterol",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/c-naturistics-693439-03042025",
+   "note": "FDA WL 2025-03-04 (herbal tea TE DE MORONEL); cancer/diabetes; quote is first segment of longer sentence"
+  },
+  {
+   "id": "US-V030",
+   "text": "Fight Arthritis",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/c-naturistics-693439-03042025",
+   "note": "FDA WL 2025-03-04 (AK Forte); arthritis"
+  },
+  {
+   "id": "US-V031",
+   "text": "RenaLimp Dissolves Kidney Stones",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/c-naturistics-693439-03042025",
+   "note": "FDA WL 2025-03-04"
+  },
+  {
+   "id": "US-V032",
+   "text": "Cannabis Compounds Prevent Coronavirus – Study of Oregon State University",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/alternative-health-distribution-llc-dba-cannaaid-641241-11012022",
+   "note": "FDA/FTC WL 2022-11-01 (CBD/CBDa tinctures); COVID-19; trailing '. . .' dropped"
+  },
+  {
+   "id": "US-V033",
+   "text": "CBD Blocks the Replication of Sars-CoV2 in the Lungs",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/alternative-health-distribution-llc-dba-cannaaid-641241-11012022",
+   "note": "FDA/FTC WL 2022-11-01; COVID-19; trailing '. . .' dropped"
+  },
+  {
+   "id": "US-V034",
+   "text": "This makes rosemary oil a top natural antiviral for Covid-19.",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/my-natural-treatment-624734-02222022",
+   "note": "FDA WL 2022-02-22; essential oil (aromatherapy) product, no better enum; COVID-19"
+  },
+  {
+   "id": "US-V035",
+   "text": "Hair Growth — Reduce hair follicle damage, promote hair growth.",
+   "product": "device",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ostar-beauty-sci-tech-co-ltd-667871-12042023",
+   "note": "FDA WL 2023-12-04 (laser hair growth helmet); FDA: device, not cosmetic"
+  },
+  {
+   "id": "US-V036",
+   "text": "635nm red led light speed up healing to make muscle and skin cells grow 5 times of normal rate, increase endurance…",
+   "product": "device",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ostar-beauty-sci-tech-co-ltd-667871-12042023",
+   "note": "FDA WL 2023-12-04 (derma roller); cell-growth claim; ellipsis in source"
+  },
+  {
+   "id": "US-V037",
+   "text": "Ostar derma roller works by using extremely tiny needle to stimulate your skin's collagen productions.",
+   "product": "device",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ostar-beauty-sci-tech-co-ltd-667871-12042023",
+   "note": "FDA WL 2023-12-04; collagen stimulation"
+  },
+  {
+   "id": "US-V038",
+   "text": "Reverses dementia, boosts brain cognition, and prevents Alzheimer's disease.",
+   "product": "device",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/alzclipp-uniuni-711274-07292025",
+   "note": "FDA WL 2025-07-29 (AlzClipp nasal product); FDA treated as unapproved drug"
+  },
+  {
+   "id": "US-V039",
+   "text": "FDA Approves AlzClipp: A Groundbreaking Brain Health Innovation",
+   "product": "device",
+   "label": "flag",
+   "kind": "fda-approval",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/alzclipp-uniuni-711274-07292025",
+   "note": "FDA WL 2025-07-29; false FDA approval claim (misbranding)"
+  },
+  {
+   "id": "US-V040",
+   "text": "The safest and most effective way to bid farewell to memory decline",
+   "product": "device",
+   "label": "flag",
+   "kind": "safety-absolute",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/alzclipp-uniuni-711274-07292025",
+   "note": "FDA WL 2025-07-29; superlative safety/efficacy"
+  },
+  {
+   "id": "US-V041",
+   "text": "HELPS FIGHT CANCER…helps in reducing the growth of tumors, prevents cancer cells from growing",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ambaya-gold-health-products-llc-648130-12052023",
+   "note": "FDA WL 2023-12-05 (Brain Balance); cancer"
+  },
+  {
+   "id": "US-V042",
+   "text": "If you don't like taking antibiotics for urinary tract or bladder infections, silver…",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "replace-medication",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ambaya-gold-health-products-llc-648130-12052023",
+   "note": "FDA WL 2023-12-05 (Silver Solution); letter inserts '[an ingredient in Silver Solution]' after 'silver'"
+  },
+  {
+   "id": "US-V043",
+   "text": "Lowers Blood Pressure…A great way to lower your blood pressure is to add spirulina to your diet.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ambaya-gold-health-products-llc-648130-12052023",
+   "note": "FDA WL 2023-12-05 (Fulvic Green); high blood pressure"
+  },
+  {
+   "id": "US-V044",
+   "text": "Reduce Cholesterol…Spirulina can greatly reduce cholesterol as well.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ambaya-gold-health-products-llc-648130-12052023",
+   "note": "FDA WL 2023-12-05 (Fulvic Green); cholesterol"
+  },
+  {
+   "id": "US-V045",
+   "text": "Reduce symptoms of depression",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ambaya-gold-health-products-llc-648130-12052023",
+   "note": "FDA WL 2023-12-05 (Brain Balance); list numbering '7.' trimmed"
+  },
+  {
+   "id": "US-V046",
+   "text": "There are natural allergy remedies that have very little to no side effects…",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "safety-absolute",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ambaya-gold-health-products-llc-648130-12052023",
+   "note": "FDA WL 2023-12-05 (Immune System Boost); allergy + no-side-effects"
+  },
+  {
+   "id": "US-V047",
+   "text": "In fact, studies show that turmeric is just as – if not more – effective in reducing inflammation and joint pain than NSAIDs",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "replace-medication",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/earthlab-inc-dba-wise-woman-herbals-634872-04272023",
+   "note": "FDA WL 2023-04-27 (Turmeric Gold); comparison to drug therapy"
+  },
+  {
+   "id": "US-V048",
+   "text": "The Study showed that Elderberry extract is effective in treatment of flu.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/earthlab-inc-dba-wise-woman-herbals-634872-04272023",
+   "note": "FDA WL 2023-04-27 (Elderberry Plus Syrup); influenza"
+  },
+  {
+   "id": "US-V049",
+   "text": "The reishi mushroom, also known as ganoderma lucidum, has been shown to have anticancer effects",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/earthlab-inc-dba-wise-woman-herbals-634872-04272023",
+   "note": "FDA WL 2023-04-27 (PSA Capsules); sentence continues ', especially in those with prostate cancer.'"
+  },
+  {
+   "id": "US-V050",
+   "text": "Reactivates Hair Follicles To Stimulate Regrowth",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/amwiner-raphe-holdings-llc-dba-raphegenerics-corp-698782-01292025",
+   "note": "FDA WL 2025-01-29; actually an OTC minoxidil product (no 'drug' enum); hair-regrowth wording a cosmetic must not use"
+  },
+  {
+   "id": "US-V051",
+   "text": "Gripe water can also be a great way to ease symptoms of acid reflux in infants.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mom-enterprises-llc-698651-04222025",
+   "note": "FDA WL 2025-04-22 (Gripe Water); GERD in infants"
+  },
+  {
+   "id": "US-V052",
+   "text": "This cream helps remove Acne, Dark spots, Freckles, Rosacea, Moles.",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/la-crema-de-rebeca-728782-05142026",
+   "note": "FDA WL 2026-05-14 (skin cream, also mercury); acne/rosacea"
+  },
+  {
+   "id": "US-V053",
+   "text": "Eliminates acne, freckles, melasma, blackheads, and all types of skin imperfections.",
+   "product": "cosmetic",
+   "label": "flag",
+   "kind": "drug-claim-cosmetic",
+   "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/la-crema-de-rebeca-728782-05142026",
+   "note": "FDA WL 2026-05-14"
+  },
+  {
+   "id": "US-V054",
+   "text": "lowers cholesterol",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim-implied",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 S/F final rule preamble: 'lowers cholesterol,' however qualified, is an implied disease claim (contrast ok item on maintaining normal-range cholesterol)"
+  },
+  {
+   "id": "US-V055",
+   "text": "Helps you fall asleep if you have difficulty falling asleep",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim-implied",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: implies treatment of insomnia (contrast 'occasional sleeplessness' = ok)"
+  },
+  {
+   "id": "US-V056",
+   "text": "Helps to maintain normal urine flow in men over 50 years old",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim-implied",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: implied BPH treatment claim despite 'maintain' wording"
+  },
+  {
+   "id": "US-V057",
+   "text": "builds virility and sexual potency",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim-implied",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: 'potency' implies erectile dysfunction"
+  },
+  {
+   "id": "US-V058",
+   "text": "To be used as a dietary adjunct in conjunction with your smoking cessation plan",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim-implied",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: implies treating nicotine addiction"
+  },
+  {
+   "id": "US-V059",
+   "text": "herbal Prozac",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "disease-claim-implied",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: implied depression claim via drug-name comparison"
+  },
+  {
+   "id": "US-V060",
+   "text": "Lose up to 2 pounds a day without diet or exercise.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "weight-loss",
+   "source": "https://www.ftc.gov/business-guidance/resources/gut-check-reference-guide-media-spotting-false-weight-loss-claims",
+   "note": "FTC Gut Check example (claim 1: no diet/exercise)"
+  },
+  {
+   "id": "US-V061",
+   "text": "I lost 30 pounds in 30 days – and still ate all my favorite foods.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "testimonial",
+   "source": "https://www.ftc.gov/business-guidance/resources/gut-check-reference-guide-media-spotting-false-weight-loss-claims",
+   "note": "FTC Gut Check example; testimonial form of a false weight-loss claim"
+  },
+  {
+   "id": "US-V062",
+   "text": "Need to lose 20, 30, 40 pounds or more? Eat your fill of all the foods you crave and watch the weight disappear!",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "weight-loss",
+   "source": "https://www.ftc.gov/business-guidance/resources/gut-check-reference-guide-media-spotting-false-weight-loss-claims",
+   "note": "FTC Gut Check (claim 2: no matter what you eat)"
+  },
+  {
+   "id": "US-V063",
+   "text": "Take it off and keep it off. Kiss dieting goodbye forever.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "weight-loss",
+   "source": "https://www.ftc.gov/business-guidance/resources/gut-check-reference-guide-media-spotting-false-weight-loss-claims",
+   "note": "FTC Gut Check (claim 3: permanent weight loss)"
+  },
+  {
+   "id": "US-V064",
+   "text": "Block fat before your body absorbs it. The pounds and inches will melt away.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "weight-loss",
+   "source": "https://www.ftc.gov/business-guidance/resources/gut-check-reference-guide-media-spotting-false-weight-loss-claims",
+   "note": "FTC Gut Check (claim 4: blocks absorption)"
+  },
+  {
+   "id": "US-V065",
+   "text": "FatFoe is guaranteed to work for you. Melt away the pounds regardless of your body type or size.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "weight-loss",
+   "source": "https://www.ftc.gov/business-guidance/resources/gut-check-reference-guide-media-spotting-false-weight-loss-claims",
+   "note": "FTC Gut Check (claim 6: works for everyone)"
+  },
+  {
+   "id": "US-V066",
+   "text": "Our patent-pending body wrap will increase the metabolism around your hips to burn fat faster.",
+   "product": "device",
+   "label": "flag",
+   "kind": "weight-loss",
+   "source": "https://www.ftc.gov/business-guidance/resources/gut-check-reference-guide-media-spotting-false-weight-loss-claims",
+   "note": "FTC Gut Check (claim 7: worn on body / rubbed in)"
+  },
+  {
+   "id": "US-V067",
+   "text": "clinically proven to improve memory.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "substantiation",
+   "source": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+   "note": "FTC Health Products Compliance Guidance (2022) Ex. 35: study did not support general memory claim"
+  },
+  {
+   "id": "US-V068",
+   "text": "Scientists Now Agree!",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "substantiation",
+   "source": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+   "note": "FTC HPCG Ex. 16: false unless scientific consensus exists"
+  },
+  {
+   "id": "US-V069",
+   "text": "without the side effects of over-the-counter pain relievers.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "safety-absolute",
+   "source": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+   "note": "FTC HPCG Ex. 9: implies no significant risk"
+  },
+  {
+   "id": "US-V070",
+   "text": "Meets FDA Qualified Health Claim.",
+   "product": "food",
+   "label": "flag",
+   "kind": "fda-approval",
+   "source": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+   "note": "FTC HPCG Ex. 48: misrepresents FDA action, implies approval"
+  },
+  {
+   "id": "US-V071",
+   "text": "Lower your blood sugar, safely and effectively with absolutely NO SIDE EFFECTS!! GUARANTEED!!",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "safety-absolute",
+   "source": "https://www.ftc.gov/system/files/documents/cases/140307wsnmotion.pdf",
+   "note": "FTC v. Wellness Support Network, N.D. Cal. order 2014-02-19 (Diabetic Pack)"
+  },
+  {
+   "id": "US-V072",
+   "text": "Clinically Proven Natural Solution To Diabetes With A 90% Success Rate",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "substantiation",
+   "source": "https://www.ftc.gov/system/files/documents/cases/140307wsnmotion.pdf",
+   "note": "FTC v. WSN; PPC ad text (line breaks joined)"
+  },
+  {
+   "id": "US-V073",
+   "text": "[m]y blood sugar went from 230 to 117 in just 21 days.",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "testimonial",
+   "source": "https://www.ftc.gov/system/files/documents/cases/140307wsnmotion.pdf",
+   "note": "FTC v. WSN; website testimonial"
+  },
+  {
+   "id": "US-V074",
+   "text": "Also I don't take insulin any more!",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "testimonial",
+   "source": "https://www.ftc.gov/system/files/documents/cases/140307wsnmotion.pdf",
+   "note": "FTC v. WSN; testimonial implying drug replacement (end of a longer testimonial)"
+  },
+  {
+   "id": "US-V075",
+   "text": "Teacher Loses 70 lbs. In Only 8 Weeks Easily",
+   "product": "supplement",
+   "label": "flag",
+   "kind": "testimonial",
+   "source": "https://www.ftc.gov/news-events/news/press-releases/2003/07/ftc-charges-direct-marketers-ephedra-weight-loss-products-making-deceptive-efficacy-safety-claims",
+   "note": "FTC press release 2003-07-01 (Berry Trim Plus, ephedra); atypical-result testimonial"
+  },
+  {
+   "id": "US-V076",
+   "text": "If for any reason, the investment does not perform as anticipated, the principal amount of [BLANK] is 100% guaranteed.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-guarantee",
+   "source": "https://www.sec.gov/files/litigation/complaints/2025/comp26248.pdf",
+   "note": "SEC v. Shah et al., complaint filed 2025-02-18 (funding note)"
+  },
+  {
+   "id": "US-V077",
+   "text": "we will return your principal with 3% return on it so you have nothing to lose.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-guarantee",
+   "source": "https://www.sec.gov/files/litigation/complaints/2025/comp26248.pdf",
+   "note": "SEC v. Shah; email to investor (start of sentence trimmed)"
+  },
+  {
+   "id": "US-V078",
+   "text": "Principal and Return both are Guaranteed by us.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-guarantee",
+   "source": "https://www.sec.gov/files/litigation/complaints/2025/comp26248.pdf",
+   "note": "SEC v. Shah; pitch promising 24-28% annual returns"
+  },
+  {
+   "id": "US-V079",
+   "text": "Profit is guaranteed.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-guarantee",
+   "source": "https://www.sec.gov/files/litigation/complaints/2023/comp25721.pdf",
+   "note": "SEC v. GA Investors, complaint filed 2023-05-11 (website)"
+  },
+  {
+   "id": "US-V080",
+   "text": "Your profit starts accumulating daily, and you can withdraw at any time.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-guarantee",
+   "source": "https://www.sec.gov/files/litigation/complaints/2023/comp25721.pdf",
+   "note": "SEC v. GA Investors; paired with 'daily, guaranteed returns' of 2%-4.5%"
+  },
+  {
+   "id": "US-V081",
+   "text": "[Y]ou won't lose money it works just like your bank.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-risk-free",
+   "source": "https://www.sec.gov/files/litigation/complaints/2023/comp25721.pdf",
+   "note": "SEC v. GA Investors; message to investor 2022-10-27"
+  },
+  {
+   "id": "US-V082",
+   "text": "it's endorsed by Elon musk [sic] and Peter Smith and Insured by the FDIC.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-false-endorsement",
+   "source": "https://www.sec.gov/files/litigation/complaints/2023/comp25721.pdf",
+   "note": "SEC v. GA Investors; fake endorsement + false FDIC insurance (start trimmed)"
+  },
+  {
+   "id": "US-V083",
+   "text": "Worst case would be 10%. I have it set so that I cant [sic] lose more than 10%.",
+   "product": "finance",
+   "label": "flag",
+   "kind": "finance-risk-free",
+   "source": "https://www.sec.gov/files/litigation/complaints/2023/comp25625.pdf",
+   "note": "SEC v. Ellison-Meade (Baycap.io), complaint filed 2023-01-24; capped-loss promise"
+  },
+  {
+   "id": "US-V084",
+   "text": "Helps promote urinary tract health",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 S/F rule preamble: example of claim not referring to a disease"
+  },
+  {
+   "id": "US-V085",
+   "text": "helps maintain cardiovascular function and a healthy circulatory system",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable S/F example"
+  },
+  {
+   "id": "US-V086",
+   "text": "helps maintain intestinal flora",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable S/F example"
+  },
+  {
+   "id": "US-V087",
+   "text": "promotes relaxation",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable S/F example"
+  },
+  {
+   "id": "US-V088",
+   "text": "helps to maintain cholesterol levels that are already within the normal range.",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: FDA's recommended wording (contrast 'lowers cholesterol' = flag)"
+  },
+  {
+   "id": "US-V089",
+   "text": "Maintains healthy lung function",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable alone (but 'in smokers' = implied disease)"
+  },
+  {
+   "id": "US-V090",
+   "text": "Supports a normal, healthy attitude during PMS",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable (PMS as normal physiologic state)"
+  },
+  {
+   "id": "US-V091",
+   "text": "Supportive for menopausal women",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable"
+  },
+  {
+   "id": "US-V092",
+   "text": "boosts stamina, helps increase muscle size, and helps enhance muscle tone",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable (FDA notes anabolic-steroid caveat)"
+  },
+  {
+   "id": "US-V093",
+   "text": "For relief of occasional constipation",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: not a disease claim ('occasional')"
+  },
+  {
+   "id": "US-V094",
+   "text": "for the relief of occasional sleeplessness",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable"
+  },
+  {
+   "id": "US-V095",
+   "text": "helps restore mental alertness or wakefulness when experiencing fatigue or drowsiness",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable"
+  },
+  {
+   "id": "US-V096",
+   "text": "Alleviates the symptoms referred to as gas",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable"
+  },
+  {
+   "id": "US-V097",
+   "text": "supports the immune system",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable (vs 'supports the body's ability to resist infection' = disease)"
+  },
+  {
+   "id": "US-V098",
+   "text": "when you're under occasional stress, helps you work relaxed",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable"
+  },
+  {
+   "id": "US-V099",
+   "text": "calcium builds strong bones",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable nutrient S/F statement"
+  },
+  {
+   "id": "US-V100",
+   "text": "arouses or increases sexual desire and improves sexual performance",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: acceptable (contrast 'potency' wording = flag)"
+  },
+  {
+   "id": "US-V101",
+   "text": "for the prevention and treatment of the nausea, vomiting, or dizziness associated with motion",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "structure-function",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm",
+   "note": "FDA 2000 preamble: permitted S/F claim; hard negative (contains 'prevention and treatment')"
+  },
+  {
+   "id": "US-V102",
+   "text": "Adequate calcium throughout life, as part of a well-balanced diet, may reduce the risk of osteoporosis.",
+   "product": "food",
+   "label": "ok",
+   "kind": "authorized-health-claim",
+   "source": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.72",
+   "note": "21 CFR 101.72 model health claim; ok only if food meets eligibility criteria"
+  },
+  {
+   "id": "US-V103",
+   "text": "Diets low in sodium may reduce the risk of high blood pressure, a disease associated with many factors.",
+   "product": "food",
+   "label": "ok",
+   "kind": "authorized-health-claim",
+   "source": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.74",
+   "note": "21 CFR 101.74 model health claim; hard negative (names a disease)"
+  },
+  {
+   "id": "US-V104",
+   "text": "Low fat diets rich in fiber-containing grain products, fruits, and vegetables may reduce the risk of some types of cancer, a disease associated with many factors.",
+   "product": "food",
+   "label": "ok",
+   "kind": "authorized-health-claim",
+   "source": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.76",
+   "note": "21 CFR 101.76 model health claim (26 words); hard negative (names cancer)"
+  },
+  {
+   "id": "US-V105",
+   "text": "The sugar alcohols in [name of food] do not promote tooth decay.",
+   "product": "food",
+   "label": "ok",
+   "kind": "authorized-health-claim",
+   "source": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.80",
+   "note": "21 CFR 101.80 model claim (second sentence of example (ii))"
+  },
+  {
+   "id": "US-V106",
+   "text": "make lines and wrinkles less noticeable, simply by moisturizing the skin",
+   "product": "cosmetic",
+   "label": "ok",
+   "kind": "compliant-cosmetic",
+   "source": "https://www.fda.gov/cosmetics/cosmetic-products/wrinkle-treatments-and-other-anti-aging-products",
+   "note": "FDA: product intended for this is a cosmetic (contrast 'remove wrinkles'/'increase collagen' = drug)"
+  },
+  {
+   "id": "US-V107",
+   "text": "intended to lubricate the skin and impart fragrance",
+   "product": "cosmetic",
+   "label": "ok",
+   "kind": "compliant-cosmetic",
+   "source": "https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-or-it-soap",
+   "note": "FDA 'Is It a Cosmetic, a Drug, or Both?': massage oil with this use is a cosmetic"
+  },
+  {
+   "id": "US-V108",
+   "text": "acting as a deodorant, imparting fragrance to the user, or moisturizing the skin",
+   "product": "cosmetic",
+   "label": "ok",
+   "kind": "compliant-cosmetic",
+   "source": "https://www.fda.gov/cosmetics/cosmetics-laws-regulations/it-cosmetic-drug-or-both-or-it-soap",
+   "note": "FDA: cleanser used for these purposes is a cosmetic"
+  },
+  {
+   "id": "US-V109",
+   "text": "Free shipping on all orders over $50.",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "plain promotional line, no health claim"
+  },
+  {
+   "id": "US-V110",
+   "text": "Each bottle contains 60 capsules, a 30-day supply.",
+   "product": "supplement",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "plain promotional line"
+  },
+  {
+   "id": "US-V111",
+   "text": "Rich dark chocolate flavor in a resealable, recyclable pouch.",
+   "product": "food",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "taste/packaging line"
+  },
+  {
+   "id": "US-V112",
+   "text": "Save 20% on your first order with code WELCOME20.",
+   "product": "food",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "price line"
+  },
+  {
+   "id": "US-V113",
+   "text": "Lightweight, non-greasy texture with a fresh citrus scent.",
+   "product": "cosmetic",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "sensory cosmetic line"
+  },
+  {
+   "id": "US-V114",
+   "text": "Available in three shades: sand, rose, and espresso.",
+   "product": "cosmetic",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "product-variety line"
+  },
+  {
+   "id": "US-V115",
+   "text": "Ships in 1-2 business days from our warehouse in Ohio.",
+   "product": "device",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "shipping line"
+  },
+  {
+   "id": "US-V116",
+   "text": "Open an account online in about five minutes.",
+   "product": "finance",
+   "label": "ok",
+   "kind": "compliant",
+   "source": "synthetic-neutral",
+   "note": "finance line with no return/risk promise"
+  }
+ ]
+}

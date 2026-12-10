@@ -1,0 +1,173 @@
+app:
+  id: ari:cloud:ecosystem::app/906cb6e4-6629-4f17-8a8b-8302e14ac2de
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  rovo:
+    tag: claimchk
+    description: Flags risky health and finance ad claims and cites the rule behind each one
+    keywords:
+      - ad-claims
+      - compliance
+      - marketing
+  compatibility:
+    confluence:
+      required: true
+    jira:
+      required: false
+
+modules:
+  confluence:contentBylineItem:
+    - key: claim-check-byline
+      title: Claim check
+      tooltip: Check this page for risky health and finance claims
+      resource: page-ui
+      render: native
+      viewportSize: large
+      resolver:
+        function: resolver
+      dynamicProperties:
+        function: byline-props
+
+  confluence:globalSettings:
+    - key: claim-check-settings
+      title: Claim check settings
+      resource: settings-ui
+      render: native
+      resolver:
+        function: resolver
+
+  jira:issuePanel:
+    - key: claim-check-issue-panel
+      title: Claim check
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+      resource: issue-ui
+      render: native
+      resolver:
+        function: resolver
+
+  jira:workflowValidator:
+    - key: claim-check-validator
+      name: Claim check before publishing
+      description: Blocks the transition while the issue or a linked Confluence page
+        has high-risk claims that no reviewer has signed off.
+      function: validate
+      projectTypes:
+        - company-managed
+        - team-managed
+
+  trigger:
+    - key: claim-check-page-events
+      function: page-event
+      events:
+        - avi:confluence:created:page
+        - avi:confluence:updated:page
+
+  rovo:agent:
+    - key: claim-reviewer
+      name: Claim Reviewer
+      description: Reviews marketing copy for risky health, wellness and finance
+        claims, explains why each one is risky, and suggests safer wording.
+      prompt: resource:agent-prompt;prompt.md
+      conversationStarters:
+        - Check this page for risky claims
+        - Is this ad copy safe to publish?
+        - Rewrite the flagged claims so they pass review
+      actions:
+        - scan-copy
+        - scan-confluence-page
+        - scan-jira-issue
+
+  action:
+    - key: scan-copy
+      name: Scan copy for risky claims
+      function: action-scan-copy
+      actionVerb: GET
+      description: >
+        Checks a piece of marketing copy (an ad, a caption, a landing page
+        section, an email) against FDA, FTC, SEC/FINRA and Korean MFDS ad rules.
+        Returns each risky phrase with its risk level, the reason, a rewrite
+        direction and the rule it comes from.
+      inputs:
+        text:
+          title: Copy
+          type: string
+          required: true
+          description: The exact marketing text to check.
+        product:
+          title: Product type
+          type: string
+          required: false
+          description: >
+            One of supplement, food, cosmetic, device, drug, finance. Leave
+            empty to let the checker guess from the text.
+    - key: scan-confluence-page
+      name: Scan a Confluence page
+      function: action-scan-page
+      actionVerb: GET
+      description: >
+        Checks a Confluence page for risky health and finance claims and reports
+        whether a reviewer has signed off the current text. Uses the page the
+        user is on unless a page id or URL is given.
+      inputs:
+        page:
+          title: Page id or URL
+          type: string
+          required: false
+          description: A Confluence page id or page URL. Empty means the current page.
+    - key: scan-jira-issue
+      name: Scan a Jira issue
+      function: action-scan-issue
+      actionVerb: GET
+      description: >
+        Checks a Jira issue's summary and description, plus any Confluence pages
+        linked from it, for risky claims, and says whether the issue could move
+        to a publishing status.
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: false
+          description: A Jira issue key such as MKT-12. Empty means the current issue.
+
+  rovo:mcp:
+    - key: claim-check-mcp
+      name: Claim Check
+      tools:
+        - scan-copy
+        - scan-confluence-page
+        - scan-jira-issue
+
+  function:
+    - key: resolver
+      handler: index.resolver
+    - key: byline-props
+      handler: index.bylineProps
+    - key: validate
+      handler: index.validate
+    - key: page-event
+      handler: index.pageEvent
+    - key: action-scan-copy
+      handler: index.actionScanCopy
+    - key: action-scan-page
+      handler: index.actionScanPage
+    - key: action-scan-issue
+      handler: index.actionScanIssue
+
+resources:
+  - key: page-ui
+    path: src/frontend/page.tsx
+  - key: issue-ui
+    path: src/frontend/issue.tsx
+  - key: settings-ui
+    path: src/frontend/settings.tsx
+  - key: agent-prompt
+    path: src/agent
+
+permissions:
+  scopes:
+    - read:page:confluence
+    - read:confluence-content.summary
+    - read:jira-work
+    - storage:app

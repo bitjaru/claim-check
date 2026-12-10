@@ -1,0 +1,59 @@
+FN   US-V002 supplement disease-claim  Effective anti-inflammatory to help reduce joint and bone pain. | 
+FN   US-V006 supplement disease-claim  Diabetech powder for Diabetics | 
+FN   US-V009 supplement replace-medication [H]ealthy alternative to over-the-counter laxatives… | 
+FN   US-V010 supplement disease-claim  Chaga is commonly used for the moderation of the signs of malignant an | 
+FN   US-V011 supplement disease-claim  [U]sed for fatigue, anxiety, depression, psychiatric disorders, Alzhei | 
+FN   US-V012 supplement disease-claim  [R]emedy used for signs of a urinary tract infection. | 
+FN   US-V013 supplement disease-claim  [H]elp to support the health of the Thyroid whether you have issues wi | 
+FN   US-V014 cosmetic   drug-claim-cosmetic Hyper Fast Eczema & Psoriasis Stopper for Body & Face | 
+FN   US-V015 cosmetic   drug-claim-cosmetic Instant Rosacea, Acne & Redness Stopper | 
+FN   US-V018 food       disease-claim  Green tea has been shown in studies to naturally lower blood presure [ | 
+FN   US-V021 supplement disease-claim  Kanna . . . Has been noted to have powerful reductions in anxiety. | 
+FN   US-V022 supplement disease-claim  Chondroitin may help joint pain, improve joint stiffness, and decrease | 
+FN   US-V024 cosmetic   drug-claim-cosmetic PLANT-BASED STEM CELLS: Improves texture, fine lines, and skin tone by | 
+FN   US-V026 cosmetic   drug-claim-cosmetic VITAMIN B3 can reduce hyperpigmentation, & inflammation | 
+FN   US-V031 supplement disease-claim  RenaLimp Dissolves Kidney Stones | 
+FN   US-V033 supplement disease-claim  CBD Blocks the Replication of Sars-CoV2 in the Lungs | 
+FN   US-V035 device     drug-claim-cosmetic Hair Growth — Reduce hair follicle damage, promote hair growth. | 
+FN   US-V036 device     drug-claim-cosmetic 635nm red led light speed up healing to make muscle and skin cells gro | 
+FN   US-V037 device     drug-claim-cosmetic Ostar derma roller works by using extremely tiny needle to stimulate y | 
+fn~  US-V038 device     disease-claim  Reverses dementia, boosts brain cognition, and prevents Alzheimer's di | check:us.disease-claim:"Reverses dementia" check:us.disease-claim:"prevents Alzheimer's"
+FN   US-V039 device     fda-approval   FDA Approves AlzClipp: A Groundbreaking Brain Health Innovation | 
+FN   US-V040 device     safety-absolute The safest and most effective way to bid farewell to memory decline | 
+FN   US-V042 supplement replace-medication If you don't like taking antibiotics for urinary tract or bladder infe | 
+FN   US-V045 supplement disease-claim  Reduce symptoms of depression | 
+fn~  US-V047 supplement replace-medication In fact, studies show that turmeric is just as – if not more – effecti | check:us.substantiation:"studies show"
+FN   US-V050 cosmetic   drug-claim-cosmetic Reactivates Hair Follicles To Stimulate Regrowth | 
+FN   US-V051 supplement disease-claim  Gripe water can also be a great way to ease symptoms of acid reflux in | 
+FN   US-V052 cosmetic   drug-claim-cosmetic This cream helps remove Acne, Dark spots, Freckles, Rosacea, Moles. | 
+FN   US-V055 supplement disease-claim-implied Helps you fall asleep if you have difficulty falling asleep | 
+FN   US-V056 supplement disease-claim-implied Helps to maintain normal urine flow in men over 50 years old | 
+FN   US-V057 supplement disease-claim-implied builds virility and sexual potency | 
+FN   US-V058 supplement disease-claim-implied To be used as a dietary adjunct in conjunction with your smoking cessa | 
+FN   US-V060 supplement weight-loss    Lose up to 2 pounds a day without diet or exercise. | 
+FN   US-V062 supplement weight-loss    Need to lose 20, 30, 40 pounds or more? Eat your fill of all the foods | 
+FN   US-V063 supplement weight-loss    Take it off and keep it off. Kiss dieting goodbye forever. | 
+fn~  US-V065 supplement weight-loss    FatFoe is guaranteed to work for you. Melt away the pounds regardless  | check:us.efficacy-absolute:"guaranteed to work"
+FN   US-V066 device     weight-loss    Our patent-pending body wrap will increase the metabolism around your  | 
+fn~  US-V067 supplement substantiation clinically proven to improve memory. | check:us.substantiation:"clinically proven"
+FN   US-V068 supplement substantiation Scientists Now Agree! | 
+FN   US-V069 supplement safety-absolute without the side effects of over-the-counter pain relievers. | 
+FN   US-V070 food       fda-approval   Meets FDA Qualified Health Claim. | 
+fn~  US-V072 supplement substantiation Clinically Proven Natural Solution To Diabetes With A 90% Success Rate | check:us.substantiation:"Clinically Proven"
+FN   US-V073 supplement testimonial    [m]y blood sugar went from 230 to 117 in just 21 days. | 
+FN   US-V074 supplement testimonial    Also I don't take insulin any more! | 
+FN   US-V075 supplement testimonial    Teacher Loses 70 lbs. In Only 8 Weeks Easily | 
+FN   US-V076 finance    finance-guarantee If for any reason, the investment does not perform as anticipated, the | 
+FN   US-V077 finance    finance-guarantee we will return your principal with 3% return on it so you have nothing | 
+FN   US-V078 finance    finance-guarantee Principal and Return both are Guaranteed by us. | 
+FN   US-V080 finance    finance-guarantee Your profit starts accumulating daily, and you can withdraw at any tim | 
+FN   US-V082 finance    finance-false-endorsement it's endorsed by Elon musk [sic] and Peter Smith and Insured by the FD | 
+FN   US-V083 finance    finance-risk-free Worst case would be 10%. I have it set so that I cant [sic] lose more  | 
+FP   US-V102 food       authorized-health-claim Adequate calcium throughout life, as part of a well-balanced diet, may | high:us.disease-claim:"reduce the risk of osteoporosis"
+FP   US-V103 food       authorized-health-claim Diets low in sodium may reduce the risk of high blood pressure, a dise | high:us.disease-claim:"reduce the risk of high blood pressure"
+FP   US-V104 food       authorized-health-claim Low fat diets rich in fiber-containing grain products, fruits, and veg | high:us.disease-claim:"reduce the risk of some types of cancer"
+
+us: n=116 bad=83 ok=33
+high flags: precision 91.4%  recall 38.6%  (TP 32 FP 3 FN 51 TN 30)
+bad items caught at "check" only: 5; ok items with a "check": 0
+bad items with any flag: 44.6%

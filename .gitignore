@@ -1,0 +1,5 @@
+node_modules/
+submission/
+research/kr-corpus.json
+*.log
+.DS_Store

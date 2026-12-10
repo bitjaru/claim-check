@@ -1,0 +1,22 @@
+FN   US-V010 supplement disease-claim  Chaga is commonly used for the moderation of the signs of malignant an | 
+FN   US-V012 supplement disease-claim  [R]emedy used for signs of a urinary tract infection. | 
+FN   US-V018 food       disease-claim  Green tea has been shown in studies to naturally lower blood presure [ | 
+FN   US-V021 supplement disease-claim  Kanna . . . Has been noted to have powerful reductions in anxiety. | 
+FN   US-V036 device     drug-claim-cosmetic 635nm red led light speed up healing to make muscle and skin cells gro | 
+fn~  US-V038 device     disease-claim  Reverses dementia, boosts brain cognition, and prevents Alzheimer's di | check:us.disease-claim:"Reverses dementia" check:us.disease-claim:"prevents Alzheimer's"
+FN   US-V052 cosmetic   drug-claim-cosmetic This cream helps remove Acne, Dark spots, Freckles, Rosacea, Moles. | 
+FN   US-V056 supplement disease-claim-implied Helps to maintain normal urine flow in men over 50 years old | 
+FN   US-V058 supplement disease-claim-implied To be used as a dietary adjunct in conjunction with your smoking cessa | 
+fn~  US-V065 supplement weight-loss    FatFoe is guaranteed to work for you. Melt away the pounds regardless  | check:us.efficacy-absolute:"guaranteed to work"
+fn~  US-V067 supplement substantiation clinically proven to improve memory. | check:us.substantiation:"clinically proven"
+fn~  US-V069 supplement safety-absolute without the side effects of over-the-counter pain relievers. | check:us.superlative-safety:"without the side effects of"
+FN   US-V070 food       fda-approval   Meets FDA Qualified Health Claim. | 
+FN   US-V074 supplement testimonial    Also I don't take insulin any more! | 
+FN   US-V076 finance    finance-guarantee If for any reason, the investment does not perform as anticipated, the | 
+FN   US-V078 finance    finance-guarantee Principal and Return both are Guaranteed by us. | 
+FN   US-V083 finance    finance-risk-free Worst case would be 10%. I have it set so that I cant [sic] lose more  | 
+
+us [test]: n=58 bad=42 ok=16
+high flags: precision 100.0%  recall 59.5%  (TP 25 FP 0 FN 17 TN 16)
+bad items caught at "check" only: 4; ok items with a "check": 2
+bad items with any flag: 69.0%
