@@ -3,7 +3,7 @@
 About 5 minutes. You need a Confluence site. Jira is optional but shows the publishing gate. Rovo is optional and only needed for the agent.
 
 ## 1. Install
-1. Open the installation link and pick your site. Confluence is required.
+1. Open the installation link from the Devpost submission and pick your site. Confluence is required.
 2. On the same screen, also connect Jira if your site has it.
 3. Approve the scopes: read pages, read Jira work, app storage. The app makes no calls outside Atlassian.
 
