@@ -298,7 +298,7 @@ export const usHealthRules: Rule[] = [
       /(?<!\btry (?:it |them |us |\w+ )?)\brisk[- ]free(?!\s+(?:trial|returns?|purchase|guarantee|for \d+ days))\b/g,
     ],
     why: 'No product is free of risk for everyone. Absolute safety claims are hard to substantiate and are a common FTC complaint item.',
-    fix: 'State what is known instead, e.g. "Well tolerated in a 12-week study of 120 adults", and keep warnings.',
+    fix: 'Remove it. If you have safety data, say only what it shows (for example "well tolerated in a 12-week study of 120 adults") and keep warnings.',
     cite: [CITE.ftcHealth],
   },
   {

@@ -73,7 +73,7 @@ modules:
       conversationStarters:
         - Check this page for risky claims
         - Is this ad copy safe to publish?
-        - Rewrite the flagged claims so they pass review
+        - Suggest rewrites for the flagged claims
       actions:
         - scan-copy
         - scan-confluence-page
